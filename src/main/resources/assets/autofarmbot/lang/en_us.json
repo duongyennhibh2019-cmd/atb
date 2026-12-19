@@ -1,0 +1,7 @@
+{
+  "key.category.autofarmbot.main": "AutoFarmBot",
+  "key.autofarmbot.toggle_eat": "Toggle Auto-Eat",
+  "key.autofarmbot.toggle_ah": "Toggle Auto-AH",
+  "key.autofarmbot.toggle_order": "Toggle Auto-Order",
+  "key.autofarmbot.toggle_build": "Toggle Auto-Build"
+}
